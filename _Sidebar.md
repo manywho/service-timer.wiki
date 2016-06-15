@@ -9,5 +9,4 @@ Service Name
 - [[Configuration]]
 - [[Types]]
 - [[Actions]]
-- [[Code]]
 - [[How Tos |HowTos]]
